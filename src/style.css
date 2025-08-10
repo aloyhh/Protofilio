@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+    background-color: #282c33;
+    font-family: "Open Sans", sans-serif;
+}
+
+.header{
+    border-bottom: 1px solid rgba(171, 178, 191, 0.2);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+h1{
+    color: #c778dd;
+    font-size: 25px
+}
+
+.nav ul{
+    display: flex;
+    gap: 25px;
+    font-size:20px;
+    
+    
+}
+
+.nav a:hover{
+    color: #ffffff
+}
+
+
+ul, a{
+    list-style-type: none;
+    text-decoration: none;
+    color:#abb2bf
+}
+
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: #abb2bf;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+
+@media screen and (max-width: 768px) {
+    .burger{
+        display: block;
+    }
+
+    .nav ul{
+        display: none;
+    }
+
+    .nav.Active ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #282c33;
+        padding: 20px 0;
+        
+    }
+}
+
+.Section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.title{
+    color: #ffffff
+}
+
+.title span{
+    color: #c778dd;
+}
+
+.left-section p{
+    color:#abb2bf;
+}
+
+.small-box span {
+    color: #c778dd;
+}
+
+.small-box {
+    color:#abb2bf;
+    background-color:#282c33;
+    border: 1px solid rgba(171, 178, 191, 0.2);
+    border-radius: 5px;
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+.left-section button{
+    background-color: #c778dd;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.left-section{
+    
+    
+
+}
+
+.left-section h1{
+    font-size: 4.25rem;
+    
+
+}
+
+.left-section button:hover{
+    background-color: rgba(171, 178, 191, 0.2);
+}
+
+.right-section{
+    background-color: rgb(171 178 191 / 0.1);
+    border-radius: 10px;
+    padding: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    
+}
+
+.right-section .avatar-container{
+    background-color: rgb(171 178 191 / 0.2);
+    padding: 50px ;
+    border-radius: 50%;
+}
+
+.avatar-container .avatar{
+    font-size: 60px;
+}
+.right-section .small-box{
+    position: relative;
+    right: -160px;
+    bottom: -173px;
+    
+    
+}
